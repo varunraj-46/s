@@ -1,0 +1,9 @@
+<<<<<<< HEAD
+edit 1 
+edit 3
+=======
+edit 1edit 2
+>>>>>>> ff01858 (Save Local changes to app.txt)
+
+edit 4 
+batmoblies
